@@ -1,0 +1,57 @@
+# Who can keep the service running?
+
+**Assessment • December 24, 2026** · [Evidence timeline](README.md)
+
+The best evidence for an emergency management model appears when several jurisdictions need help at once. The weakest part of the analogy is the work that must continue every day. An emergency declaration can mobilize specialists. A monitoring center still has to renew licenses, cover shifts, investigate alerts, and show its clients what happened.
+
+## What changed
+
+**Mobilization is an observable capability.** Louisiana used emergency authority and Guard support for school systems. Texas activated its cyber annex and operations center after governments sharing a technology provider were hit. The state reported that assistance was no longer needed within a week. That leaves the completion date of local recovery open. Tennessee used Guard personnel during a commercial software outage. These cases span malicious activity and accidental disruption. They demonstrate that states can assemble help across organizations. The evidence does not establish how reliably another jurisdiction could obtain it. [Louisiana](README.md#nlr-0010) · [Texas](README.md#nlr-0011) · [Tennessee](README.md#nlr-0028)
+
+**States also operate standing services.** New York’s 2022 commitment preceded testimony documenting shared log monitoring for 36 cities and counties in 2026. The interval measures time to the evidence captured here. The first activation could have come much earlier. A government may centralize visibility while leaving field work, service priorities, and resident communication distributed. [Commitment](README.md#nlr-0019) · [Testimony](README.md#nlr-0040)
+
+**The strongest counterexample comes from a university.** Angelo State’s first agreement preceded service by about three months. Its client count then grew from 37 at the start of FY25 to 115 by March 2026. Auditors found unsustainable spending and incomplete evidence of alert handling. A standing interlocal service with per-device costs looks more like a managed service provider than a disaster response team. Growth can increase the financial exposure of the provider that communities now depend on. [Agreement](README.md#nlr-0046) · [Service](README.md#nlr-0047) · [Audit](README.md#nlr-0039)
+
+## What the threat record supports
+
+A compromised software supplier, a defective update, impersonated officials, and a precautionary shutdown pose different problems. All can interrupt decisions or services. The sources establish these mechanisms with different levels of confidence. This sample cannot estimate whether attacks are accelerating or how often AI determines the outcome.
+
+- **Commercial dependence.** SolarWinds demonstrates actual compromise. The CrowdStrike outage shows how a common product can affect both state computing and emergency dispatch without a hostile actor. A useful procurement test asks whether alternate communications, identity checks, and restoration support remain available when the primary provider fails. [Federal review](README.md#nlr-0018) · [Dispatch](README.md#nlr-0027)
+- **AI and trust.** The FBI documented synthetic voice messages. Maryland characterized its incidents as AI-driven. Those statements differ in specificity. The county policy addresses internal use, while the federal memorandum directs defensive work. None supplies a population estimate for successful AI-enabled intrusions. Track verified misuse, attempted impersonation, confirmed loss, and defensive adoption separately. [FBI](README.md#nlr-0030) · [County](README.md#nlr-0036) · [Federal directive](README.md#nlr-0041) · [Maryland](README.md#nlr-0042)
+- **Service continuity.** Indian River County rerouted emergency calls during roughly 3 hours and 45 minutes of network disruption. Iowa restored critical systems while some devices still needed attention. Maryland announced alternate certification seven days after its declaration. Four days later the temporary process still distinguished among claim weeks. A resident needs a completed transaction. Measure the delay to payment and the backlog after reopening alongside the time to technical restoration. [Iowa](README.md#nlr-0027) · [Alternate process](README.md#nlr-0045) · [Remaining limits](README.md#nlr-0049)
+
+## Who pays, decides, and answers for results?
+
+| Level | Evidence of capability | Missing evidence |
+|---|---|---|
+| Federal | Concurrent response roles, directives, grants, and external review | Comparable field staffing, time to fulfill assistance requests, and the disposition of new funding |
+| State and regional | Shared monitoring, emergency mobilization, purchasing, and binding rules | Cost per active client, authority to act after hours, renewal rates, and corrective action closure |
+| Local | Deadline relief, emergency call rerouting, and rules for staff use of AI | Completion rates, outages by service, and residents unable to use the fallback |
+| Tribal and territorial | A dedicated Tribal award route, territorial planning, and technical partnerships | Recipient-defined outcomes, recurring funding, and locally controlled capacity |
+
+[Federal roles](README.md#nlr-0006) · [Grant review](README.md#nlr-0029) · [Ransom rules](README.md#nlr-0017) · [Atlanta](README.md#nlr-0007) · [Tribal awards](README.md#nlr-0024) · [Guam](README.md#nlr-0025)
+
+### Three unresolved questions
+
+1. **Does central purchasing preserve access?** The transition to paid MS-ISAC membership moved a financing decision to participating governments. Texas absorbed that decision for a defined term. Measure organizations still actively using services after renewal, including jurisdictions that declined coverage. The Texas announcement alone cannot establish current coverage. [Fee change](README.md#nlr-0033) · [Procurement](README.md#nlr-0034)
+2. **Can prevention survive a grant cycle?** Training and monitoring represent preventive investment. GAO found multiple plans for financing continuation. A congressional call to restore grants and a Mississippi application calendar four days later can coexist because state spending can follow earlier awards. The specific award supporting Mississippi remains to be traced. Obtain the award identifier, obligation, payments, closeout, and first locally financed renewal. [GAO](README.md#nlr-0029) · [Congress](README.md#nlr-0043) · [Mississippi](README.md#nlr-0044)
+3. **Where is the labor constraint?** A senator’s staffing estimate, a regional audit of required training, and municipal awareness awards measure different things. None estimates local vacancies. Compare funded positions, filled shifts, turnover, contractor hours, and unresolved work. Treat rural staffing disadvantage as a hypothesis. The smaller Texas entities, a major city, and county systems differ in scale and service mix. The current cases cannot rank rural, suburban, and urban preparedness. [Staffing](README.md#nlr-0038) · [Audit](README.md#nlr-0039) · [Training](README.md#nlr-0026)
+
+## Competing explanations and tests
+
+| Explanation | Evidence that would strengthen it | Evidence that would weaken it |
+|---|---|---|
+| Emergency management organizes assistance | Repeated use of documented activation thresholds, mutual aid, and exercises across states | Assistance routinely arrives by direct contract without emergency coordination |
+| Economies of scale drive consolidation | Smaller clients renew pooled services outside grant cycles at lower total cost for equivalent coverage | Comparable independent providers deliver equal coverage at lower sustained cost |
+| Mandates drive adoption | Dated budget records explicitly link new controls to statutory deadlines | Implementation predates the mandate or comparable unregulated peers change at the same time |
+| Reporting explains apparent improvement | Better reporting increases recorded activity while independent service tests remain flat | Matched exercises and resident outcomes improve with stable reporting rules |
+
+The mechanisms can operate together. In particular, legal restrictions on ransom payments can coexist with reliance on a private recovery firm. For incident-to-law claims, look for a committee report, appropriation justification, or sponsor statement explicitly naming the incident. No causal inference connects the 2019 Texas cluster to the 2025 command statute in this baseline.
+
+## Disclosure and operational security
+
+Early notice can help residents find services and alert partners. Excess detail can also expose a temporary weakness. Publish service impact, available alternatives, update times, and retrospective aggregate results. Keep unresolved technical gaps, exact remediation windows, and sensitive dependencies out of case notes. No case here establishes that publicity accelerated exploitation. Evaluate that hypothesis with retrospective aggregate incident windows, independent evidence of prior activity, and controls for patch availability and changes in reporting.
+
+## Conditional outlook for 2027
+
+**Low confidence forecast.** Where annual fees replace centralized subsidies, some governments will seek state sponsorship or pooled contracts. Test this against renewal documents across at least three states by December 2027. Broad independent renewal at stable participation, or a return to federally covered access, would weaken the forecast. Revisit sooner if enacted funding, a verified service closure, or an independent recovery review changes the baseline.
