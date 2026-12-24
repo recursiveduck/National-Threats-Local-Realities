@@ -1,0 +1,21 @@
+# Adding a milestone
+
+Use the next unused ID. Replace the sample values and copy the row into the [timeline](README.md). Keep the five columns. A dot indicates no separate action established by these sources.
+
+```markdown
+| YYYY-MM-DD | Jurisdiction | [Action and stage](#nlr-0000) | Federal action | State action. Local action. |
+
+### NLR-0000
+
+**Action and stage** · Category · Date · Jurisdiction
+
+Describe the documented action, authority, responsible actors, and affected service.
+
+Give the measured result, period, denominator, costs, and funding stage where known. Identify the source of any estimate. State the most important limitation or competing account.
+
+[Issuing body and document](URL) · [Independent review](URL)
+
+Related → [NLR-0001](#nlr-0001) · [Timeline](#master-timeline)
+```
+
+For a later milestone, create a separate record and link it from the original. For a correction, identify the old and revised claim, source, and date in the change log. Add each source once to the register and list every record it supports.
