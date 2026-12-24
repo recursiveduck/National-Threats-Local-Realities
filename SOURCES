@@ -1,0 +1,91 @@
+# Source register
+
+Reviewed December 24, 2026. **Opened** identifies 38 records carried forward from version 1.0. **Rechecked** identifies 11 previously indexed originals whose relevant passages were retrieved in this review. **Replacement** identifies six inspected sources covering four inaccessible originals. **Added** identifies one additional activation record. Access labels describe retrieval, not independent confirmation or continued availability. See the [review notes](#review-notes) for the evidence behind each change.
+
+| Source | Publisher host | Access | Records |
+|---|---|---|---|
+| [NSTAC communications resiliency report](https://www.cisa.gov/sites/default/files/publications/NSTAC-Report-to-the-President-on-Communications-Resiliency-2011-04-19.pdf#page=79) | `www.cisa.gov` | Rechecked | | [NLR-0001](README.md#nlr-0001), [NLR-0008](README.md#nlr-0008) |
+| [EO 13587](https://obamawhitehouse.archives.gov/the-press-office/2011/10/07/executive-order-structural-reforms-improve-security-classified-networks-) | `obamawhitehouse.archives.gov` | Opened | | [NLR-0002](README.md#nlr-0002) |
+| [South Carolina taxpayer notice](https://oag.ca.gov/system/files/SC%20DoR%20CA%20Resident%20Notice%20December%204%202012_proof_v3_0.pdf#page=1) | `oag.ca.gov` | Opened | | [NLR-0003](README.md#nlr-0003) |
+| [NIST framework history](https://www.nist.gov/cyberframework/history-and-creation-csf-11) | `www.nist.gov` | Opened | | [NLR-0004](README.md#nlr-0004), [NLR-0005](README.md#nlr-0005) |
+| [GAO-25-107313](https://www.gao.gov/products/gao-25-107313) | `www.gao.gov` | Opened | | [NLR-0005](README.md#nlr-0005), [NLR-0016](README.md#nlr-0016), [NLR-0021](README.md#nlr-0021), [NLR-0029](README.md#nlr-0029) |
+| [PPD-41](https://obamawhitehouse.archives.gov/the-press-office/2016/07/26/presidential-policy-directive-united-states-cyber-incident) | `obamawhitehouse.archives.gov` | Opened | | [NLR-0006](README.md#nlr-0006) |
+| [GAO-22-104746](https://www.gao.gov/products/gao-22-104746) | `www.gao.gov` | Opened | | [NLR-0006](README.md#nlr-0006), [NLR-0014](README.md#nlr-0014), [NLR-0015](README.md#nlr-0015), [NLR-0018](README.md#nlr-0018) |
+| [Atlanta Journal-Constitution payment update](https://www.ajc.com/news/local/atlanta-provides-updates-city-payments-late-fees-after-cyberattack/uexXHZm2Z8Fm91C0nEM0dP/) | `www.ajc.com` | Replacement | | [NLR-0007](README.md#nlr-0007) |
+| [DOJ Atlanta indictment](https://www.justice.gov/usao-ndga/pr/atlanta-us-attorney-charges-iranian-nationals-city-atlanta-ransomware-attack) | `www.justice.gov` | Opened | | [NLR-0007](README.md#nlr-0007), [NLR-0009](README.md#nlr-0009) |
+| [Public Law 115-278](https://www.govinfo.gov/content/pkg/PLAW-115publ278/html/PLAW-115publ278.htm) | `www.govinfo.gov` | Opened | | [NLR-0008](README.md#nlr-0008) |
+| [Louisiana executive budget briefing](https://www.doa.la.gov/media/u1idoxp0/budget-presentation_jlcb.pdf#page=55) | `www.doa.la.gov` | Rechecked | | [NLR-0010](README.md#nlr-0010), [NLR-0013](README.md#nlr-0013) |
+| [Army Guard account](https://tmd.texas.gov/guard-cyber-teams-key-asset-in-cyber-defense) | `tmd.texas.gov` | Opened | | [NLR-0010](README.md#nlr-0010), [NLR-0011](README.md#nlr-0011) |
+| [Texas DIR self-evaluation](https://www.sunset.texas.gov/public/uploads/2023-10/~Texas%20Department%20of%20Information%20Resources%20Self-Evaluation%20Report%202024-2025_Corrected.pdf#page=202) | `www.sunset.texas.gov` | Rechecked | | [NLR-0011](README.md#nlr-0011), [NLR-0012](README.md#nlr-0012) |
+| [Texas DIR response panel](https://dir.texas.gov/sites/default/files/12%20ISF%202020%20Ransomware%202019%20A%20Texas%20Response%20-%20Panel.pdf) | `dir.texas.gov` | Replacement | | [NLR-0011](README.md#nlr-0011), [NLR-0012](README.md#nlr-0012) |
+| [Louisiana 173 JBE 2019](https://gov.louisiana.gov/assets/ExecutiveOrders/173-JBE-2019-OMV-Cyberattack.pdf#page=1) | `gov.louisiana.gov` | Rechecked | | [NLR-0013](README.md#nlr-0013) |
+| [Cal OES grant history](https://www.caloes.ca.gov/office-of-the-director/policy-administration/finance-administration/grants-management/homeland-security-emergency-management-programs/state-and-local-cybersecurity-grant-program/) | `www.caloes.ca.gov` | Opened | | [NLR-0016](README.md#nlr-0016), [NLR-0021](README.md#nlr-0021) |
+| [FEMA FY22 fact sheet](https://www.fema.gov/print/pdf/node/641881#page=1) | `www.fema.gov` | Rechecked | | [NLR-0016](README.md#nlr-0016) |
+| [NC G.S. 143-800](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-800.html) | `www.ncleg.gov` | Opened | | [NLR-0017](README.md#nlr-0017) |
+| [NY JSOC project overview](https://its.ny.gov/pb085ad-jsoc-part-1#page=115) | `its.ny.gov` | Rechecked | | [NLR-0019](README.md#nlr-0019) |
+| [Cook Senate testimony](https://www.nysenate.gov/sites/default/files/admin/structure/media/manage/filefile/a/2026-10/Meghan%20Cook%20Testimony%20to%20SENLocalGov%202026-10-01%20Panel%201.pdf#page=11) | `www.nysenate.gov` | Opened | | [NLR-0019](README.md#nlr-0019), [NLR-0020](README.md#nlr-0020), [NLR-0040](README.md#nlr-0040) |
+| [NY shared services launch](https://www.governor.ny.gov/news/governor-hochul-announces-launch-30-million-shared-services-program-enhance-cyber-defenses) | `www.governor.ny.gov` | Opened | | [NLR-0020](README.md#nlr-0020) |
+| [2023 national strategy](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/03/National-Cybersecurity-Strategy-2023.pdf#page=9) | `bidenwhitehouse.archives.gov` | Opened | | [NLR-0022](README.md#nlr-0022), [NLR-0037](README.md#nlr-0037) |
+| [Pacific Island Times approval report](https://www.pacificislandtimes.com/post/feds-approve-guam-s-cybersecurity-plan) | `www.pacificislandtimes.com` | Replacement | | [NLR-0023](README.md#nlr-0023) |
+| [FEMA Tribal award bulletin](https://www.fema.gov/sites/default/files/documents/fema_fy23-tcgp-award-ib.pdf#page=1) | `www.fema.gov` | Rechecked | | [NLR-0024](README.md#nlr-0024) |
+| [Defense Department Guam mission report](https://www.dvidshub.net/news/printable/474321) | `www.dvidshub.net` | Replacement | | [NLR-0025](README.md#nlr-0025) |
+| [Massachusetts training announcement](https://www.mass.gov/news/healey-driscoll-administration-announces-2024-municipal-cybersecurity-awareness-training-grant-program-awards) | `www.mass.gov` | Rechecked | | [NLR-0026](README.md#nlr-0026) |
+| [Iowa restoration report](https://governor.iowa.gov/press-release/2024-07-19/states-critical-it-systems-restored-fully-operational-after-global-crowdstrike-outage) | `governor.iowa.gov` | Opened | | [NLR-0027](README.md#nlr-0027), [NLR-0028](README.md#nlr-0028) |
+| [Indian River County dispatch notice](https://indianriver.gov/news_detail_T23_R194.php) | `indianriver.gov` | Rechecked | | [NLR-0027](README.md#nlr-0027), [NLR-0028](README.md#nlr-0028) |
+| [Tennessee restoration report](https://www.tn.gov/finance/news/2024/7/25/crowdstrike-outage-restored.html) | `www.tn.gov` | Opened | | [NLR-0028](README.md#nlr-0028) |
+| [FBI I-051525-PSA](https://www.ic3.gov/PSA/2025/PSA250515) | `www.ic3.gov` | Opened | | [NLR-0030](README.md#nlr-0030) |
+| [Texas HB 150 summary](https://capitol.texas.gov/billlookup/BillSummary.aspx?Bill=HB150&LegSess=89R) | `capitol.texas.gov` | Opened | | [NLR-0031](README.md#nlr-0031), [NLR-0050](README.md#nlr-0050) |
+| [Texas signing announcement](https://gov.texas.gov/news/post/governor-abbott-signs-texas-cyber-command-into-law-in-san-antonio) | `gov.texas.gov` | Rechecked | | [NLR-0031](README.md#nlr-0031) |
+| [FY25 funding notice](https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348992#page=4) | `apply07.grants.gov` | Opened | | [NLR-0032](README.md#nlr-0032) |
+| [CISA FY25 FAQ](https://www.cisa.gov/sites/default/files/2025-08/FY25_SLCGP_NOFO_FAQs_508.pdf#page=13) | `www.cisa.gov` | Rechecked | | [NLR-0032](README.md#nlr-0032), [NLR-0044](README.md#nlr-0044) |
+| [CIS membership FAQ](https://www.cisecurity.org/ms-isac/ms-isac-membership-faq) | `www.cisecurity.org` | Opened | | [NLR-0033](README.md#nlr-0033) |
+| [Texas DIR procurement](https://dir.texas.gov/news/texas-secures-ms-isac-statewide-membership-behalf-texas-government-entities) | `dir.texas.gov` | Opened | | [NLR-0033](README.md#nlr-0033), [NLR-0034](README.md#nlr-0034) |
+| [S. 3251 introduced text](https://www.govinfo.gov/app/details/BILLS-119s3251is) | `www.govinfo.gov` | Opened | | [NLR-0035](README.md#nlr-0035), [NLR-0043](README.md#nlr-0043) |
+| [Williamson County policy](https://www.wilcotx.gov/2110/AI-Policy) | `www.wilcotx.gov` | Opened | | [NLR-0036](README.md#nlr-0036) |
+| [2026 White House strategy release](https://www.whitehouse.gov/releases/2026/03/white-house-unveils-president-trumps-cyber-strategy-for-america/) | `www.whitehouse.gov` | Opened | | [NLR-0037](README.md#nlr-0037) |
+| [Warner oversight statement](https://www.warner.senate.gov/newsroom/press-releases/warner-raises-alarm-on-cisa-workforce-and-budget-cuts-that-are-leaving-our-country-vulnerable-to-threats/) | `www.warner.senate.gov` | Opened | | [NLR-0038](README.md#nlr-0038) |
+| [Texas audit 27-001](https://sao.texas.gov/reports/main/27-001.pdf#page=3) | `sao.texas.gov` | Opened | | [NLR-0039](README.md#nlr-0039), [NLR-0046](README.md#nlr-0046), [NLR-0047](README.md#nlr-0047) |
+| [NSPM-19](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/) | `www.whitehouse.gov` | Opened | | [NLR-0041](README.md#nlr-0041), [NLR-0048](README.md#nlr-0048) |
+| [Maryland EO 01.01.2026.23](https://governor.maryland.gov/media/1165#page=2) | `governor.maryland.gov` | Opened | | [NLR-0042](README.md#nlr-0042) |
+| [Maryland emergency release](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc) | `governor.maryland.gov` | Opened | | [NLR-0042](README.md#nlr-0042) |
+| [Schumer legislative request](https://www.schumer.senate.gov/newsroom/press-releases/schumer-launches-three-pronged-cybersecurity-plan-to-safeguard-critical-infrastructure-against-cyberattacks-as-malicious-hackers-and-ai-threaten-the-safety-of-local-communities-nationwide) | `www.schumer.senate.gov` | Opened | | [NLR-0043](README.md#nlr-0043) |
+| [Mississippi funding memo](https://www.homelandsecurity.ms.gov/sites/mohs/files/Grants%20Documents/SLCGP%20Grant%20Application%202027/SLCGP%20Notice%20of%20Funding%2012.18.26.pdf) | `www.homelandsecurity.ms.gov` | Opened | | [NLR-0044](README.md#nlr-0044) |
+| [Mississippi application schedule](https://www.homelandsecurity.ms.gov/node/73) | `www.homelandsecurity.ms.gov` | Opened | | [NLR-0044](README.md#nlr-0044) |
+| [Maryland alternate filing notice](https://governor.maryland.gov/news/press-releases/gov-moore-maryland-department-labor-announce-new-options-unemployment-claimants-amid-ongoin) | `governor.maryland.gov` | Opened | | [NLR-0045](README.md#nlr-0045), [NLR-0049](README.md#nlr-0049) |
+| [Maryland Labor FAQ](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml) | `labor.maryland.gov` | Opened | | [NLR-0049](README.md#nlr-0049) |
+| [Texas transition page](https://www.txcc.texas.gov/cybersecurity-transition) | `www.txcc.texas.gov` | Opened | | [NLR-0050](README.md#nlr-0050) |
+| [Public Law 117-58](https://www.govinfo.gov/content/pkg/PLAW-117publ58/html/PLAW-117publ58.htm) | `www.govinfo.gov` | Opened | | [NLR-0016](README.md#nlr-0016) |
+| [Federal FY22 listing](https://simpler.grants.gov/opportunity/a9f49397-73a8-4fef-9f14-d4c5c0186a8b) | `simpler.grants.gov` | Opened | | [NLR-0021](README.md#nlr-0021), [NLR-0051](README.md#nlr-0051) |
+| [FEMA bulletin 479](https://files.simpler.grants.gov/opportunities/a9f49397-73a8-4fef-9f14-d4c5c0186a8b/attachments/4d308a11-54ae-426d-acb5-2661f2574523/Information_Bulletin_479_Updated_Fiscal_Year_2022_SLCGP_Allocation_Amounts.pdf) | `files.simpler.grants.gov` | Opened | | [NLR-0021](README.md#nlr-0021), [NLR-0051](README.md#nlr-0051) |
+| [Atlanta mayor’s congressional testimony](https://www.govinfo.gov/content/pkg/CHRG-116hhrg38782/pdf/CHRG-116hhrg38782.pdf) | `www.govinfo.gov` | Replacement | | [NLR-0007](README.md#nlr-0007) |
+| [Guam cybersecurity plan](https://ghs.guam.gov/sites/default/files/2023_2025_pacific_cyberguard_kontra_i_piligru_28nov23.pdf) | `ghs.guam.gov` | Replacement | | [NLR-0023](README.md#nlr-0023) |
+| [DHS activation fact sheet](https://www.fbiic.gov/public/2009/nov/NCCICfactsheetfinal.pdf) | `www.fbiic.gov` | Added | | [NLR-0001](README.md#nlr-0001) |
+
+## Review notes
+
+### Original passages retrieved
+
+| Source | Locator and finding |
+|---|---|
+| NSTAC report | NCCIC description confirms continuous operations beginning October 2009. The additional DHS announcement supplies October 30. |
+| Louisiana budget | Slide 55 distinguishes July school incidents from August ESF-17 authorization. |
+| Texas DIR self-evaluation | “2019 Ransomware Incident” distinguishes initial reports, 23 affected entities, and August 23 support status. |
+| Louisiana proclamation | Section 1 and the license relief provisions document statewide authority and the December 4 deadline. |
+| FEMA FY22 fact sheet | Opening program description assigns CISA technical duties and FEMA award administration. |
+| New York project overview | Section 2 names the six cities and February 22, 2022 commitment. |
+| FEMA Tribal bulletin | July 1, 2024 award table. Sum of 32 line items equals $18,246,845. |
+| Massachusetts training release | January 25, 2024 opening paragraph projects 78,000 employees across 227 municipalities and districts. |
+| Indian River County notice | Opening paragraphs specify rerouting and approximate restoration at 4:45 a.m. |
+| Texas signing release | June 2, 2025 dateline and opening paragraph confirm signature of HB 150. |
+| CISA FY25 FAQ | Pass-through section explicitly includes the rural amount within the local share. |
+
+### Four original pages unavailable for direct inspection
+
+The following sources from 1.0 are retired. Their replacement links appear in the corresponding records above. The inability to retrieve a page does not establish that its publisher removed it.
+
+| Retired source | Evidence used in 1.1 | Remaining limit |
+|---|---|---|
+| Atlanta fee notice | [NLR-0007](README.md#nlr-0007) uses the mayor’s testimony for service impacts and the Atlanta Journal-Constitution for April 20 fee relief. | The fee deadline rests on reporting. |
+| Texas DIR recovery update | [NLR-0012](README.md#nlr-0012) uses DIR’s self-evaluation and the military response timeline in the panel presentation. | Military mission completion and the end of state support are separate indicators. Neither measures full recovery. |
+| Guam plan announcement | [NLR-0023](README.md#nlr-0023) uses the territorial plan and Pacific Island Times reporting. | Territorial approval appears in the plan. The federal acceptance letter remains uninspected. |
+| Guam mission notice | [NLR-0025](README.md#nlr-0025) uses the Defense Department’s June 18 account of the June 4–14 mission. | The revised account uses the military participant scope and omits the original cross-agency headcount. |
