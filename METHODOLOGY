@@ -1,0 +1,42 @@
+# Research method
+
+[Timeline](README.md) · [Source register](SOURCES.md) · [Assessment](OBSERVATIONS.md)
+
+## Scope and sampling
+
+This is a purposive United States case series. State, local, tribal, and territorial (SLTT) institutions are the focus. Tribal nations have independent authority and should be identified by name when the evidence permits. Federal cases qualify if they establish a mechanism relevant to other governments or clarify the limits of comparison.
+
+Include a milestone if a public record documents a change in authority, money, capability, service delivery, or independent evaluation. Include nonmalicious failures when they test the same continuity arrangements. Exclude speculative incidents, unattributed claims without supporting evidence, and routine announcements that add no decision or outcome. Record retrospective evidence at the event date when known. Identify later testimony or audit dates separately.
+
+The initial search used targeted combinations of jurisdiction, program, incident, and year across government publications, legislative records, and provider disclosures. It favored cases with observable consequences and follow-up records. It did not systematically query all jurisdictions. Texas, New York, large agencies, recent events, and publicized disruptions are overrepresented. Missing years do not imply inactivity. Never count rows as attacks or estimate national prevalence from this series.
+
+## Evidence rules
+
+1. Start with enacted text, orders, and controlling award documents. Then use audits, budgets, after-action reports, official disclosures, testimony, academic work, investigative reporting, and industry sources in that order where appropriate. For service availability, prefer contemporaneous operating notices to general policy statements.
+2. Seek independent corroboration for material claims. A repost, an attached press release, and two documents repeating one official do not create independent confirmation. Attribute claims about performance, staffing, losses, and attackers. Preserve discrepancies and explain which source controls each measure.
+3. Separate event, discovery, notification, publication, and review dates. Use ISO dates at supported precision. Fiscal labels describe cohorts. A later review date may be the only observable upper bound. A change in status earns a new ID. Correct errors under the existing ID with a dated change note.
+4. Classify the actual action in the timeline verb. A proposal can expire. Authorization creates legal capacity. Appropriation supplies budget authority. An allocation sets a share. An award commits support subject to its terms. Outlays require evidence of payment. Implementation requires evidence of operation. Evaluation requires a defined test, review, or audit. Record the unit, denominator, period, and scope before comparing figures.
+5. Record attempts, confirmed unauthorized access, verified disclosure, and service effects separately. A protective shutdown can happen without verified compromise. Treat a provider’s restoration claim as attributed until independently tested. Distinguish critical functions, complete restoration, and clearance of accumulated work.
+6. Keep the factual record in the action columns and opening account. State uncertainty in the entry. Reserve cross-case judgments, hypotheses, alternative explanations, and dated forecasts for the assessment. A source that names a trigger supports a documented rationale. Demonstrating an effect requires baseline evidence and a credible comparison.
+7. Use public records only. Omit resident identifiers, internal operational material, confidential employer records, and information that would expose an unresolved weakness. Cite the originating page. Record a public archive link if one is available and a live page changes.
+
+## Comparable follow-up
+
+Select one urban, suburban, and rural jurisdiction within the same state and funding cycle. Document the classification source and year, match the public service and approximate transaction volume, and include a nonparticipant. Collect a pre-enrollment year and repeat at six and twelve months. Identify staffing changes, vendor transitions, disruptions, and reporting changes. Small samples support process comparisons. They cannot isolate a causal effect by themselves.
+
+| Measure | Numerator or interval | Denominator or check |
+|---|---|---|
+| Active reach | Eligible entities with verified active service in the quarter | All eligible entities in the same territory and quarter |
+| Continuity | Hours to first successful alternate transaction and to normal operation | Report each separately from the first verified interruption |
+| Resident impact | Transactions completed within the usual service target | All due transactions, including deferred and manual cases |
+| Sustainability | Services active twelve months after initial funding ends | Funded services reaching that anniversary, with unknown status reported separately |
+| Response assurance | Sampled alerts with documented disposition within agreed time | All sampled alerts, with missing records counted separately |
+| Staffing | Staffed coverage hours | Required coverage hours, separating employee and contractor time |
+
+Missing data remain unknown. Record the latest confirmed status and observation date for open intervals. Report changes in definitions. Do not treat a policy date as a deployment date.
+
+## Maintenance
+
+Allocate the next unused NLR number regardless of event date. Insert the row chronologically and use a heading containing only its ID. Add direct source links, register entries, and reciprocal links where helpful. Review open incidents when official updates appear, grant status quarterly, and the assessment annually. Preserve prior assessments in Git history with version tags. Before release, render GitHub-flavored Markdown, test internal links, inspect accessible sources, and log material corrections.
+
+Keep the five-column table while it remains readable. If detailed entries become unwieldy, move them by event year into an entries directory. Preserve a short heading and forwarding link for each original README anchor. Split the timeline only if page navigation becomes difficult.
